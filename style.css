@@ -359,6 +359,12 @@ main .main-items .main-bottom .main-bottom-down .content-container .content-cont
   /* background-color: rgba(0, 255, 0, 0.46); */
 }
 
+main .main-items .main-bottom .main-bottom-down .content-container .content-container-right a {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 main .main-items .main-bottom .main-bottom-down .content-container .content-container-right video {
   width: 100%;
   height: auto;
