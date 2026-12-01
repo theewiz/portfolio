@@ -4,16 +4,9 @@
    conventions used across the portfolio.
    ============================================================ */
 
-/* Open Sans */
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+/* Bricolage Grotesque (headings) + Hanken Grotesk (body) */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
 
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
-
-/* inter */
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-
-/* Neuton */
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Neuton:ital,wght@0,200;0,300;0,400;0,700;0,800;1,400&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
 :root {
   /* Container widths */
@@ -38,10 +31,14 @@
   --ai-rule-strong: rgba(20, 24, 29, 0.24);
 
   /* Font Family */
-  --inter: "Inter", sans-serif;
-  --openSans: "Open Sans", sans-serif;
-  --neuton: "Neuton", serif;
-  --newsreader: "Newsreader", serif;
+  --font-heading: "Bricolage Grotesque", sans-serif;
+  --font-body: "Hanken Grotesk", sans-serif;
+
+  /* Legacy aliases kept for existing rules */
+  --inter: var(--font-body);
+  --openSans: var(--font-body);
+  --neuton: var(--font-heading);
+  --newsreader: var(--font-heading);
 
   /* Typography */
   --fontSize-1: 2rem;
@@ -145,7 +142,7 @@ nav .nav-items .nav-item-left a {
 }
 
 nav .nav-items .nav-item-left a p {
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: var(--fontSize-5);
   color: var(--color-black);
   font-weight: 500;
@@ -169,7 +166,7 @@ nav .nav-items .nav-item-right {
   flex-direction: row;
   justify-content: center;
   gap: 2.5rem;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: var(--fontSize-5);
   color: var(--color-greyText);
 }
@@ -189,7 +186,7 @@ main {
   flex-direction: column;
   justify-content: start;
   align-items: center;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   padding-bottom: 6rem;
 }
 
@@ -213,7 +210,7 @@ main .main-items {
 }
 
 .ai-eyebrow {
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 1.54px;
@@ -224,7 +221,7 @@ main .main-items {
 
 .ai-hero h1 {
   margin-top: 1.5rem;
-  font-family: var(--newsreader);
+  font-family: var(--font-heading);
   font-size: clamp(2.75rem, 6vw, 5.25rem);
   font-weight: 400;
   line-height: 1.02;
@@ -240,7 +237,7 @@ main .main-items {
 .ai-hero-body {
   margin-top: 2.25rem;
   max-width: 58ch;
-  font-family: var(--newsreader);
+  font-family: var(--font-body);
   font-size: 1.25rem;
   font-weight: 400;
   line-height: 1.6;
@@ -253,7 +250,7 @@ main .main-items {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.75rem;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 12px;
   letter-spacing: 0.04em;
   color: var(--color-greyText);
@@ -299,7 +296,7 @@ main .main-items {
   position: sticky;
   top: 6.5rem;
   height: fit-content;
-  font-family: var(--inter);
+  font-family: var(--font-heading);
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.16em;
@@ -325,7 +322,7 @@ main .main-items {
 }
 
 .ai-section-body h2 {
-  font-family: var(--newsreader);
+  font-family: var(--font-heading);
   font-size: 24px;
   font-weight: 400;
   line-height: 1.14;
@@ -362,7 +359,7 @@ main .main-items {
   border-radius: 6px;
   background-color: var(--color-black);
   color: var(--color-offWhite);
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 12px;
   font-weight: 500;
   line-height: 1.2;
@@ -403,7 +400,7 @@ main .main-items {
 }
 
 .ai-p {
-  font-family: var(--newsreader);
+  font-family: var(--font-body);
   font-size: 1.1875rem;
   font-weight: 400;
   line-height: 1.62;
@@ -411,7 +408,7 @@ main .main-items {
 }
 
 .ai-note {
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.875rem;
   line-height: 1.6;
   color: var(--color-greyText);
@@ -432,7 +429,7 @@ main .main-items {
 
 .ai-split h3 {
   margin-bottom: 0.95rem;
-  font-family: var(--inter);
+  font-family: var(--font-heading);
   font-size: 10.5px;
   font-weight: 500;
   letter-spacing: 1.5px;
@@ -450,7 +447,7 @@ main .main-items {
 .ai-split li {
   position: relative;
   padding-left: 1.1rem;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.9375rem;
   line-height: 1.55;
   color: var(--color-blackGrey);
@@ -505,7 +502,7 @@ main .main-items {
 
 .ai-caption {
   width: 100%;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.8125rem;
   line-height: 1.55;
   color: #667080;
@@ -550,7 +547,7 @@ main .main-items {
   padding: 0.18rem 0.5rem;
   border: 1px solid rgba(20, 24, 29, 0.2);
   border-radius: 999px;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 9.5px;
   font-weight: 500;
   letter-spacing: 0.14em;
@@ -560,14 +557,14 @@ main .main-items {
 }
 
 .ai-ph-title {
-  font-family: var(--newsreader);
+  font-family: var(--font-heading);
   font-size: 1.2rem;
   line-height: 1.3;
   color: var(--color-black);
 }
 
 .ai-ph-note {
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.8125rem;
   line-height: 1.55;
   color: var(--color-greyText);
@@ -671,7 +668,7 @@ main .main-items {
 }
 
 .ai-flow-step {
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 9.5px;
   font-weight: 500;
   letter-spacing: 0.14em;
@@ -679,7 +676,7 @@ main .main-items {
 }
 
 .ai-flow h4 {
-  font-family: var(--newsreader);
+  font-family: var(--font-heading);
   font-size: 1.02rem;
   font-weight: 500;
   line-height: 1.25;
@@ -687,7 +684,7 @@ main .main-items {
 }
 
 .ai-flow p {
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.75rem;
   line-height: 1.5;
   color: var(--color-greyText);
@@ -710,7 +707,7 @@ main .main-items {
 
 .ai-flow-note {
   margin-top: 0.35rem;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.8125rem;
   line-height: 1.55;
   color: var(--color-greyText);
@@ -734,7 +731,7 @@ main .main-items {
 .ai-principles h2 {
   margin-top: 1.25rem;
   max-width: 18ch;
-  font-family: var(--newsreader);
+  font-family: var(--font-heading);
   font-size: clamp(2.5rem, 5vw, 4rem);
   font-weight: 400;
   line-height: 1.03;
@@ -745,7 +742,7 @@ main .main-items {
 .ai-principles-sub {
   margin-top: 1.5rem;
   max-width: 34ch;
-  font-family: var(--newsreader);
+  font-family: var(--font-body);
   font-style: italic;
   font-size: clamp(1.25rem, 2vw, 1.65rem);
   line-height: 1.35;
@@ -755,7 +752,7 @@ main .main-items {
 .ai-principles-intro {
   margin-top: 2.25rem;
   max-width: 46ch;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.95rem;
   line-height: 1.65;
   color: rgba(253, 253, 253, 0.7);
@@ -777,7 +774,7 @@ main .main-items {
 .ai-principle h3 {
   margin-bottom: 0.85rem;
   max-width: 26ch;
-  font-family: var(--newsreader);
+  font-family: var(--font-heading);
   font-size: 1.35rem;
   font-weight: 500;
   line-height: 1.3;
@@ -787,7 +784,7 @@ main .main-items {
 
 .ai-principle p {
   max-width: 52ch;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.9375rem;
   line-height: 1.65;
   color: rgba(253, 253, 253, 0.7);
@@ -798,7 +795,7 @@ main .main-items {
   padding-top: 2.5rem;
   border-top: 1px solid rgba(253, 253, 253, 0.18);
   max-width: 58ch;
-  font-family: var(--newsreader);
+  font-family: var(--font-body);
   font-size: clamp(1.3rem, 2.2vw, 1.7rem);
   font-style: italic;
   line-height: 1.42;
@@ -818,7 +815,7 @@ main .main-items {
 
 .ai-close h2 {
   margin-top: 1.5rem;
-  font-family: var(--newsreader);
+  font-family: var(--font-heading);
   font-size: clamp(2.25rem, 4.4vw, 3.6rem);
   font-weight: 400;
   line-height: 1.05;
@@ -834,7 +831,7 @@ main .main-items {
 .ai-close-body {
   margin-top: 1.75rem;
   max-width: 54ch;
-  font-family: var(--newsreader);
+  font-family: var(--font-body);
   font-size: 1.1875rem;
   line-height: 1.62;
   color: var(--color-greyText);
@@ -854,7 +851,7 @@ main .main-items {
   gap: 0.5rem;
   padding-bottom: 0.2rem;
   border-bottom: 1.5px solid var(--color-black);
-  font-family: var(--newsreader);
+  font-family: var(--font-body);
   font-size: clamp(1.35rem, 2.4vw, 1.85rem);
   line-height: 1.3;
   color: var(--color-black);
@@ -884,7 +881,7 @@ main .main-items {
   gap: 0.4rem;
   border-bottom: 1px solid var(--ai-rule-strong);
   padding-bottom: 0.15rem;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.9375rem;
   color: var(--color-greyText);
 }
@@ -1097,7 +1094,7 @@ main .main-items {
 
 .ai-toc-title {
   margin: 0 0 0.85rem;
-  font-family: var(--inter);
+  font-family: var(--font-heading);
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -1121,7 +1118,7 @@ main .main-items {
   gap: 0.55rem;
   color: var(--color-greyText);
   text-decoration: none;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.85rem;
   line-height: 1.4;
   padding: 0.25rem 0.4rem;
@@ -1170,4 +1167,14 @@ main .main-items {
   .ai-toc {
     display: none;
   }
+}
+
+/* Headings use Bricolage Grotesque */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Body copy uses Hanken Grotesk */
+body {
+  font-family: var(--font-body);
 }

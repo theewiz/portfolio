@@ -1,13 +1,6 @@
-/* Open Sans */
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+/* Bricolage Grotesque (headings) + Hanken Grotesk (body) */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
 
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
-
-/* inter */
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-
-/* Neuton */
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Neuton:ital,wght@0,200;0,300;0,400;0,700;0,800;1,400&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
 :root {
   /* Container widths */
@@ -28,14 +21,14 @@
   --color-blue: #1E90FF;
 
   /* Font Family */
-  --inter: "Inter",
-    sans-serif;
-  --openSans: "Open Sans",
-    sans-serif;
-  --neuton: "Neuton",
-    serif;
-  --newsreader: "Newsreader",
-    serif;
+  --font-heading: "Bricolage Grotesque", sans-serif;
+  --font-body: "Hanken Grotesk", sans-serif;
+
+  /* Legacy aliases kept for existing rules */
+  --inter: var(--font-body);
+  --openSans: var(--font-body);
+  --neuton: var(--font-heading);
+  --newsreader: var(--font-heading);
 
   /* Typography */
   --fontSize-1: 2rem;
@@ -124,7 +117,7 @@ nav .nav-items .nav-item-left a {
 }
 
 nav .nav-items .nav-item-left a p {
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: var(--fontSize-5);
   color: var(--color-black);
 }
@@ -147,7 +140,7 @@ nav .nav-items .nav-item-right {
   flex-direction: row;
   justify-content: center;
   gap: 2.5rem;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: var(--fontSize-5);
   color: var(--color-blackGrey);
 }
@@ -163,7 +156,7 @@ main {
   flex-direction: column;
   justify-content: start;
   align-items: start;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   /* padding-bottom: 6rem; */
 }
 
@@ -205,7 +198,7 @@ main .main-items .top .heading-img-container .left {
   flex-direction: column;
   gap: 1rem;
   padding-top: 4rem;
-  font-family: var(--newsreader);
+  font-family: var(--font-heading);
 }
 
 main .main-items .top .heading-img-container .left .link {
@@ -230,7 +223,7 @@ main .main-items .bottom {
   flex-direction: column;
   justify-content: start;
   align-items: center;
-  font-family: var(--openSans);
+  font-family: var(--font-body);
   /* padding: 6rem 0;
   background-color: beige; */
 }
@@ -272,7 +265,7 @@ main .main-items .bottom .content-container .left .left-bottom {
   display: flex;
   flex-direction: column;
   gap: 1.125rem;
-  font-family: var(--newsreader);
+  font-family: var(--font-body);
   font-size: 1.1rem;
 }
 
@@ -287,7 +280,7 @@ main .main-items .bottom .content-container .right {
   flex-direction: column;
   gap: 2rem;
   padding: 6rem 0;
-  font-family: var(--newsreader);
+  font-family: var(--font-body);
   font-size: 1.1rem;
   /* background-color: rgb(254, 180, 180); */
 }
@@ -335,7 +328,7 @@ main .main-items .bottom .content-container .right .eighth-box h1,
 main .main-items .bottom .content-container .right .ninth-box h1,
 main .main-items .bottom .content-container .right .tenth-box h1,
 main .main-items .bottom .content-container .right .eleventh-box h1 {
-  font-family: var(--inter);
+  font-family: var(--font-heading);
   font-size: var(--fontSize-2);
   font-weight: 500;
   color: var(--color-black);
@@ -495,7 +488,7 @@ main .main-items .bottom .content-container .right .first-box .line8 .contributo
 
 .neuton {
   font-size: var(--fontSize-2);
-  font-family: var(--neuton);
+  font-family: var(--font-heading);
 }
 
 .beneath-neuton-container {
@@ -660,7 +653,7 @@ main .main-items .bottom .content-container .right .tenth-box .demo video {
 
   .neuton {
     font-size: 1.25rem;
-    font-family: var(--neuton);
+    font-family: var(--font-heading);
   }
 
   .text {
@@ -671,7 +664,7 @@ main .main-items .bottom .content-container .right .tenth-box .demo video {
 }
 /* Key Metrics visual cards */
 main .main-items .bottom .content-container .right .third-box .metrics-section-label {
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.95rem;
   font-weight: 500;
   color: var(--color-greyText);
@@ -705,7 +698,7 @@ main .main-items .bottom .content-container .right .third-box .metric-card:hover
 }
 
 main .main-items .bottom .content-container .right .third-box .metric-card .metric-value {
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 20px;
   font-weight: 600;
   line-height: 1.2;
@@ -715,7 +708,7 @@ main .main-items .bottom .content-container .right .third-box .metric-card .metr
 }
 
 main .main-items .bottom .content-container .right .third-box .metric-card .metric-label {
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.95rem;
   font-weight: 400;
   line-height: 1.45;
@@ -772,7 +765,7 @@ main .main-items .bottom .content-container .right .seventh-box .ux-grid-card:nt
 main .main-items .bottom .content-container .right .seventh-box .ux-grid-card:nth-child(4)::before { background: #d8c9f0; }
 
 main .main-items .bottom .content-container .right .seventh-box .ux-grid-index {
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -781,7 +774,7 @@ main .main-items .bottom .content-container .right .seventh-box .ux-grid-index {
 
 main .main-items .bottom .content-container .right .seventh-box .ux-grid-card p {
   margin: 0;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.55;
   color: var(--color-blackGrey);
@@ -823,7 +816,7 @@ main .main-items .bottom .content-container .right .seventh-box .ux-flow-marker 
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 0.9rem;
   font-weight: 600;
   line-height: 1;
@@ -856,7 +849,7 @@ main .main-items .bottom .content-container .right .seventh-box .ux-flow-step:la
 
 main .main-items .bottom .content-container .right .seventh-box .ux-flow-content p {
   margin: 0;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.6;
   color: var(--color-blackGrey);
@@ -877,4 +870,14 @@ main .main-items .bottom .content-container .right .seventh-box .ux-flow-content
   main .main-items .bottom .content-container .right .seventh-box .ux-flow-marker::after {
     top: 1.8rem;
   }
+}
+
+/* Headings use Bricolage Grotesque */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Body copy uses Hanken Grotesk */
+body {
+  font-family: var(--font-body);
 }

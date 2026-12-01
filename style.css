@@ -1,13 +1,6 @@
-/* Open Sans */
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+/* Bricolage Grotesque (headings) + Hanken Grotesk (body) */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
 
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
-
-/* inter */
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-
-/* Neuton */
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Neuton:ital,wght@0,200;0,300;0,400;0,700;0,800;1,400&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
 :root {
   /* Container widths */
@@ -28,14 +21,14 @@
   --color-blue: #1E90FF;
 
   /* Font Family */
-  --inter: "Inter",
-    sans-serif;
-  --openSans: "Open Sans",
-    sans-serif;
-  --neuton: "Neuton",
-    serif;
-  --newsreader: "Newsreader",
-    serif;
+  --font-heading: "Bricolage Grotesque", sans-serif;
+  --font-body: "Hanken Grotesk", sans-serif;
+
+  /* Legacy aliases kept for existing rules */
+  --inter: var(--font-body);
+  --openSans: var(--font-body);
+  --neuton: var(--font-heading);
+  --newsreader: var(--font-heading);
 
   /* Typography */
   --fontSize-1: 2rem;
@@ -121,7 +114,7 @@ nav .nav-items .nav-item-left a {
 }
 
 nav .nav-items .nav-item-left a p {
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: var(--fontSize-5);
   color: var(--color-black);
   font-weight: 500;
@@ -145,7 +138,7 @@ nav .nav-items .nav-item-right {
   flex-direction: row;
   justify-content: center;
   gap: 2.5rem;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-size: var(--fontSize-5);
   color: var(--color-greyText);
 }
@@ -161,7 +154,7 @@ main {
   flex-direction: column;
   justify-content: start;
   align-items: center;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   padding-bottom: 6rem;
 }
 
@@ -184,7 +177,7 @@ main .main-items .main-top {
 }
 
 main .main-items .main-top h1 {
-  font-family: var(--newsreader);
+  font-family: var(--font-heading);
   font-size: 8rem;
   letter-spacing: -0.35rem;
   font-weight: 400;
@@ -195,12 +188,12 @@ main .main-items .main-top h1 .surname {
 }
 
 main .main-items .main-top .main-top-body {
-  font-family: var(--newsreader);
+  font-family: var(--font-body);
 }
 
 main .main-items .main-top .main-top-body .main-top-body-1 {
   padding: 2rem 0;
-  font-family: var(--inter);
+  font-family: var(--font-body);
   font-weight: 400;
   font-size: 2rem;
   letter-spacing: -0.96px;
@@ -231,7 +224,7 @@ main .main-items .main-top .main-top-body .main-top-body-2 span a {
 }
 
 main .main-items .main-top .main-top-links {
-  font-family: var(--newsreader);
+  font-family: var(--font-body);
   width: 100%;
   height: auto;
   display: fleX;
@@ -310,7 +303,7 @@ main .main-items .main-bottom .main-bottom-down .content-container .content-cont
 }
 
 main .main-items .main-bottom .main-bottom-down .content-container .content-container-left .heading h1 {
-  font-family: var(--newsreader);
+  font-family: var(--font-heading);
   font-size: var(--fontSize-1);
   font-weight: 500;
   cursor: pointer;
@@ -333,7 +326,7 @@ main .main-items .main-bottom .main-bottom-down .content-container .content-cont
 }
 
 main .main-items .main-bottom .main-bottom-down .content-container .content-container-left .body-link .body {
-  font-family: var(--newsreader);
+  font-family: var(--font-body);
   font-size: 1.25rem;
   color: var(--color-greyText);
 }
@@ -481,7 +474,17 @@ main .main-items .main-bottom .main-bottom-down .content-container .content-cont
   }
 
   main .main-items .main-bottom .main-bottom-down .content-container .content-container-left .body-link .body {
-    font-family: var(--newsreader);
+    font-family: var(--font-body);
     font-size: var(--fontSize-4);
   }
+}
+
+/* Headings use Bricolage Grotesque */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Body copy uses Hanken Grotesk */
+body {
+  font-family: var(--font-body);
 }

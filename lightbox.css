@@ -169,7 +169,7 @@
   bottom: max(0.75rem, env(safe-area-inset-bottom));
   transform: translateX(-50%);
   color: rgba(255, 255, 255, 0.85);
-  font-family: var(--inter, system-ui, -apple-system, sans-serif);
+  font-family: var(--font-body, "Hanken Grotesk", system-ui, -apple-system, sans-serif);
   font-size: 0.875rem;
   line-height: 1.4;
   letter-spacing: 0.02em;
